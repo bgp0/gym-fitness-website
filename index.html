@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Forge Fitness — a fictional gym demo website with programmes, class schedule, BMI calculator and membership plans.">
+  <title>Forge Fitness — Train Stronger</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#top" aria-label="Forge Fitness home">
+        <span class="logo-mark" aria-hidden="true">F</span>
+        <span>Forge<em>Fitness</em></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#programmes">Programmes</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#bmi">BMI Calculator</a></li>
+        <li><a href="#plans">Membership</a></li>
+        <li><a class="nav-cta" href="#trial">Free Trial</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="demo-label">Demo project</span> Fictional gym website</p>
+          <h1>Forge a stronger<br><span>version of you.</span></h1>
+          <p class="hero-lead">Strength training, high-energy cardio and restorative mind &amp; body classes — coached programmes for every level, in one motivating space.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#trial">Start free trial</a>
+            <a class="btn btn-ghost" href="#schedule">View class schedule</a>
+          </div>
+          <ul class="stat-chips" aria-label="Gym highlights">
+            <li><strong>40+</strong><span>classes / week</span></li>
+            <li><strong>12</strong><span>expert coaches</span></li>
+            <li><strong>05:30–23:00</strong><span>open daily</span></li>
+            <li><strong>4.9★</strong><span>member rating</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-card visual-main">
+            <div class="visual-ring"></div>
+            <div class="visual-bar bar-one"></div>
+            <div class="visual-bar bar-two"></div>
+            <div class="visual-bar bar-three"></div>
+            <p class="visual-caption">This week at Forge</p>
+            <p class="visual-big">PUSH<br>PULL<br><span>PROGRESS</span></p>
+          </div>
+          <div class="visual-card visual-float float-top">
+            <strong>HIIT Blast</strong>
+            <span>Today · 18:00 · Studio A</span>
+          </div>
+          <div class="visual-card visual-float float-bottom">
+            <strong>+18% strength</strong>
+            <span>average in 12 weeks*</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programmes -->
+    <section class="section" id="programmes">
+      <div class="container">
+        <p class="section-eyebrow">Programmes</p>
+        <h2>Train your way</h2>
+        <p class="section-lead">Pick a focus or mix them all. Every programme includes coach guidance, progress tracking and a friendly first session.</p>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon icon-strength" aria-hidden="true">◆</div>
+            <h3>Strength</h3>
+            <p>Barbell, dumbbell and machine training built around progressive overload and solid technique.</p>
+            <ul>
+              <li>Powerlifting basics</li>
+              <li>Hypertrophy blocks</li>
+              <li>1-to-1 form checks</li>
+            </ul>
+            <p class="card-meta">All levels · 60 min</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon icon-cardio" aria-hidden="true">●</div>
+            <h3>Cardio &amp; Conditioning</h3>
+            <p>High-energy intervals, cycling and rowing sessions that build engine, speed and stamina.</p>
+            <ul>
+              <li>HIIT Blast</li>
+              <li>Spin &amp; rhythm ride</li>
+              <li>Run club Saturdays</li>
+            </ul>
+            <p class="card-meta">Intermediate+ · 45 min</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon icon-mind" aria-hidden="true">▲</div>
+            <h3>Mind &amp; Body</h3>
+            <p>Yoga, Pilates and mobility work to move better, recover faster and reset after hard training.</p>
+            <ul>
+              <li>Sunrise yoga</li>
+              <li>Core Pilates</li>
+              <li>Mobility &amp; breathwork</li>
+            </ul>
+            <p class="card-meta">All levels · 50 min</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon icon-coach" aria-hidden="true">★</div>
+            <h3>Personal Coaching</h3>
+            <p>A personal plan, nutrition habits and weekly check-ins with a coach in your corner.</p>
+            <ul>
+              <li>Custom programme</li>
+              <li>Nutrition guidance</li>
+              <li>Progress reviews</li>
+            </ul>
+            <p class="card-meta">By appointment · 60 min</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule -->
+    <section class="section section-alt" id="schedule">
+      <div class="container">
+        <p class="section-eyebrow">Weekly schedule</p>
+        <h2>Classes this week</h2>
+        <p class="section-lead">Filter by training type to find your next session.</p>
+
+        <div class="filter-bar" role="group" aria-label="Filter classes by type">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="strength" aria-pressed="false">Strength</button>
+          <button type="button" class="filter-btn" data-filter="cardio" aria-pressed="false">Cardio</button>
+          <button type="button" class="filter-btn" data-filter="mind-body" aria-pressed="false">Mind &amp; Body</button>
+        </div>
+        <p class="filter-status" id="filterStatus" aria-live="polite"></p>
+
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Time</th>
+                <th scope="col">Class</th>
+                <th scope="col">Type</th>
+                <th scope="col">Coach</th>
+                <th scope="col">Studio</th>
+              </tr>
+            </thead>
+            <tbody id="scheduleBody">
+              <tr data-category="strength"><td>Monday</td><td>07:00</td><td>Barbell Strength</td><td><span class="tag tag-strength">Strength</span></td><td>Maya R.</td><td>Weights Floor</td></tr>
+              <tr data-category="cardio"><td>Monday</td><td>18:00</td><td>HIIT Blast</td><td><span class="tag tag-cardio">Cardio</span></td><td>Jordan K.</td><td>Studio A</td></tr>
+              <tr data-category="mind-body"><td>Tuesday</td><td>06:30</td><td>Sunrise Yoga</td><td><span class="tag tag-mind">Mind &amp; Body</span></td><td>Priya S.</td><td>Studio B</td></tr>
+              <tr data-category="strength"><td>Tuesday</td><td>19:00</td><td>Upper Body Build</td><td><span class="tag tag-strength">Strength</span></td><td>Sam T.</td><td>Weights Floor</td></tr>
+              <tr data-category="cardio"><td>Wednesday</td><td>07:15</td><td>Spin &amp; Rhythm Ride</td><td><span class="tag tag-cardio">Cardio</span></td><td>Alex M.</td><td>Cycle Room</td></tr>
+              <tr data-category="mind-body"><td>Wednesday</td><td>18:30</td><td>Core Pilates</td><td><span class="tag tag-mind">Mind &amp; Body</span></td><td>Lena F.</td><td>Studio B</td></tr>
+              <tr data-category="strength"><td>Thursday</td><td>18:00</td><td>Leg Day Lab</td><td><span class="tag tag-strength">Strength</span></td><td>Maya R.</td><td>Weights Floor</td></tr>
+              <tr data-category="cardio"><td>Friday</td><td>12:15</td><td>Lunch Express Conditioning</td><td><span class="tag tag-cardio">Cardio</span></td><td>Jordan K.</td><td>Studio A</td></tr>
+              <tr data-category="mind-body"><td>Friday</td><td>19:00</td><td>Mobility &amp; Breathwork</td><td><span class="tag tag-mind">Mind &amp; Body</span></td><td>Priya S.</td><td>Studio B</td></tr>
+              <tr data-category="cardio"><td>Saturday</td><td>09:00</td><td>Run Club</td><td><span class="tag tag-cardio">Cardio</span></td><td>Alex M.</td><td>Meet at Reception</td></tr>
+              <tr data-category="strength"><td>Saturday</td><td>11:00</td><td>Full-Body Strength</td><td><span class="tag tag-strength">Strength</span></td><td>Sam T.</td><td>Weights Floor</td></tr>
+              <tr data-category="mind-body"><td>Sunday</td><td>10:00</td><td>Slow Flow Yoga</td><td><span class="tag tag-mind">Mind &amp; Body</span></td><td>Lena F.</td><td>Studio B</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Demo timetable — times and coaches are fictional.</p>
+      </div>
+    </section>
+
+    <!-- BMI -->
+    <section class="section" id="bmi">
+      <div class="container bmi-grid">
+        <div>
+          <p class="section-eyebrow">Health tool</p>
+          <h2>BMI calculator</h2>
+          <p class="section-lead">A quick starting point, not a diagnosis. Body mass index compares weight with height — talk to a coach or clinician for the full picture.</p>
+          <ul class="bmi-scale" aria-label="BMI categories">
+            <li><span class="dot dot-under"></span>Underweight — below 18.5</li>
+            <li><span class="dot dot-healthy"></span>Healthy — 18.5 to 24.9</li>
+            <li><span class="dot dot-over"></span>Overweight — 25 to 29.9</li>
+            <li><span class="dot dot-obese"></span>Obese — 30 and above</li>
+          </ul>
+        </div>
+
+        <form class="panel" id="bmiForm" novalidate>
+          <div class="field">
+            <label for="heightCm">Height (cm)</label>
+            <input id="heightCm" name="heightCm" type="number" inputmode="decimal" min="50" max="300" step="0.1" placeholder="e.g. 175" autocomplete="off">
+            <p class="field-error" id="heightError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="weightKg">Weight (kg)</label>
+            <input id="weightKg" name="weightKg" type="number" inputmode="decimal" min="10" max="500" step="0.1" placeholder="e.g. 72" autocomplete="off">
+            <p class="field-error" id="weightError" aria-live="polite"></p>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Calculate BMI</button>
+          <div class="bmi-result" id="bmiResult" aria-live="polite" hidden>
+            <p class="bmi-value">Your BMI: <strong id="bmiValue"></strong></p>
+            <p class="bmi-category" id="bmiCategory"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Plans -->
+    <section class="section section-alt" id="plans">
+      <div class="container">
+        <p class="section-eyebrow">Membership</p>
+        <h2>Plans that fit your routine</h2>
+        <p class="section-lead">No joining fee in this demo. Switch between monthly and yearly billing.</p>
+
+        <div class="billing-toggle" role="group" aria-label="Billing period">
+          <button type="button" class="billing-btn is-active" data-billing="monthly" aria-pressed="true">Monthly</button>
+          <button type="button" class="billing-btn" data-billing="yearly" aria-pressed="false">Yearly <span class="save-badge">save ~17%</span></button>
+        </div>
+
+        <div class="plans">
+          <article class="plan">
+            <h3>Starter</h3>
+            <p class="price"><span class="currency">£</span><span class="amount" data-monthly="29" data-yearly="290">29</span><span class="period" data-monthly="/month" data-yearly="/year">/month</span></p>
+            <ul>
+              <li>Gym floor access</li>
+              <li>2 classes per week</li>
+              <li>Locker room &amp; showers</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="#trial">Try Starter free</a>
+          </article>
+
+          <article class="plan plan-featured">
+            <p class="plan-badge">Most popular</p>
+            <h3>Forge Pro</h3>
+            <p class="price"><span class="currency">£</span><span class="amount" data-monthly="49" data-yearly="490">49</span><span class="period" data-monthly="/month" data-yearly="/year">/month</span></p>
+            <ul>
+              <li>Unlimited classes</li>
+              <li>Gym floor, any time</li>
+              <li>Monthly progress check-in</li>
+              <li>1 guest pass / month</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="#trial">Try Forge Pro free</a>
+          </article>
+
+          <article class="plan">
+            <h3>Coaching+</h3>
+            <p class="price"><span class="currency">£</span><span class="amount" data-monthly="89" data-yearly="890">89</span><span class="period" data-monthly="/month" data-yearly="/year">/month</span></p>
+            <ul>
+              <li>Everything in Forge Pro</li>
+              <li>2 coaching sessions / month</li>
+              <li>Personal programme</li>
+              <li>Nutrition guidance</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="#trial">Try Coaching+ free</a>
+          </article>
+        </div>
+        <p class="table-note" id="billingNote">Showing monthly prices. Yearly plans are billed once a year.</p>
+      </div>
+    </section>
+
+    <!-- Trial -->
+    <section class="section" id="trial">
+      <div class="container trial-grid">
+        <div>
+          <p class="section-eyebrow">Free trial</p>
+          <h2>Your first week is on us</h2>
+          <p class="section-lead">Tell us your goal and we will pretend to book you in — this demo form does not send or store anything.</p>
+          <ul class="trial-points">
+            <li>✓ 7 days of classes and gym access</li>
+            <li>✓ One coach consultation</li>
+            <li>✓ No card required</li>
+          </ul>
+        </div>
+
+        <form class="panel" id="trialForm" novalidate>
+          <div class="field">
+            <label for="trialName">Full name</label>
+            <input id="trialName" name="name" type="text" placeholder="e.g. Alex Morgan" autocomplete="name">
+            <p class="field-error" id="nameError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="trialEmail">Email address</label>
+            <input id="trialEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+            <p class="field-error" id="emailError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="trialGoal">Main goal</label>
+            <select id="trialGoal" name="goal">
+              <option value="">Choose a goal…</option>
+              <option value="build-strength">Build strength</option>
+              <option value="lose-weight">Lose weight</option>
+              <option value="improve-fitness">Improve fitness &amp; stamina</option>
+              <option value="flexibility">Flexibility &amp; mobility</option>
+              <option value="general-health">General health</option>
+            </select>
+            <p class="field-error" id="goalError" aria-live="polite"></p>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Claim free trial</button>
+          <div class="form-confirmation" id="trialConfirmation" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">F</span><span>Forge<em>Fitness</em></span></a>
+        <p>A fictional gym created as a portfolio demo. No real memberships, classes or bookings.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#programmes">Programmes</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#plans">Membership</a></li>
+          <li><a href="#trial">Free trial</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Visit (fictional)</h3>
+        <p>12 Ironworks Lane<br>Open daily 05:30–23:00<br>hello@forgefitness.example</p>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <p>© <span id="year">2026</span> Forge Fitness — Demo project. Built with HTML, CSS and JavaScript.</p>
+      <p>* Illustrative demo statistic.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
